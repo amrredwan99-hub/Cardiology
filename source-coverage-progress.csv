@@ -1,0 +1,130 @@
+﻿Source,Concept,Question IDs,Coverage audit state
+"Recommendation Table 2, p. 3652",First-line echocardiography,"PH-029, PH-218",Verified
+"Recommendation Table 2, p. 3652",Probability using TRV plus other signs,PH-219,Verified
+"Recommendation Table 2, p. 3652",Retained TRV cutoff,"PH-031, PH-324",Verified
+"Recommendation Table 2, p. 3652",Contextual decision for further testing,PH-387,Verified
+"Recommendation Table 2, p. 3652",CPET in symptomatic intermediate probability,"PH-035, PH-237",Verified
+"Recommendation Table 2, p. 3652",Perfusion imaging for unexplained PH,PH-388,Verified
+"Recommendation Table 2, p. 3652",CTPA in suspected CTEPH,PH-386,Verified
+"Recommendation Table 2, p. 3652",PAH lab panel,PH-389,Verified
+"Recommendation Table 2, p. 3652",Abdominal ultrasound for portal hypertension,PH-390,Verified
+"Recommendation Table 2, p. 3652",Chest CT in PH,PH-391,Verified
+"Recommendation Table 2, p. 3652",DSA in CTEPH,PH-392,Verified
+"Recommendation Table 2, p. 3652",PFT including DLCO,PH-039,Verified
+"Recommendation Table 2, p. 3652",Avoid open or thoracoscopic lung biopsy in PAH,PH-040,Verified
+"Recommendation Table 1, p. 3648",Confirm PH with RHC,"PH-041, PH-238",Verified
+"Recommendation Table 1, p. 3648",Experienced RHC centre,PH-042,Verified
+"Recommendation Table 1, p. 3648",Complete standardized haemodynamics,PH-043,Verified
+"Recommendation Table 1, p. 3648",CCB candidate subtypes,"PH-049, PH-223",Verified
+"Recommendation Table 1, p. 3648",Vasoreactivity at PH centre,PH-050,Verified
+"Recommendation Table 1, p. 3648",Positive vasoreactivity criteria,PH-051,Verified
+"Recommendation Table 1, p. 3648",Recommended agents,"PH-053, PH-224",Verified
+"Recommendation Table 1, p. 3648",Exclude other groups for CCB selection,"PH-054, PH-225",Verified
+"Recommendation Table 1, p. 3648",Footnote c: baseline mPAP ≤40 mmHg,PH-393,Verified
+"Recommendation Table 3, p. 3654","In patients with SSc, an annual evaluation of the risk of having PAH is recommended","PH-055, PH-253",Verified
+"Recommendation Table 3, p. 3654","In adult patients with SSc with >3 years’ disease duration, an FVC ≥40%, and a DLCO <60%, the DETECT algorithm is recommended to identify asymptomatic patients with PAH","PH-056, PH-181",Verified
+"Recommendation Table 3, p. 3654","In patients with SSc, where breathlessness remains unexplained following non-invasive assessment, RHC is recommended to exclude PAH","PH-057, PH-182",Verified
+"Recommendation Table 3, p. 3654","In patients with persistent or new-onset dyspnoea or exercise limitation following PE, further diagnostic evaluation to assess for CTEPH/CTEPD is recommended","PH-058, PH-184",Verified
+"Recommendation Table 3, p. 3654","For symptomatic patients with mismatched perfusion lung defects beyond 3 months of anticoagulation for acute PE, referral to a PH/CTEPH centre is recommended after considering the results of echocardiography, BNP/NT-proBNP, and/or CPET","PH-059, PH-185",Verified
+"Recommendation Table 3, p. 3654",Counselling regarding the risk of PAH and annual screening are recommended in individuals who test positive for PAH-causing mutations and in first-degree relatives of patients with HPAH,"PH-060, PH-183",Verified
+"Recommendation Table 3, p. 3654","In patients referred for liver transplantation, echocardiography is recommended as a screening test for PH",PH-061,Verified
+"Recommendation Table 4, p. 3660","For risk stratification at the time of diagnosis, the use of a three-strata model (low, intermediate, and high risk) is recommended, taking into account all available data, including haemodynamics","PH-062, PH-186, PH-294",Verified
+"Recommendation Table 4, p. 3660","For risk stratification during follow-up, the use of a four-strata model (low, intermediate–low, intermediate–high, and high risk) based on WHO-FC, 6MWD, and BNP/NT-proBNP is recommended, with additional variables taken into account as necessary","PH-063, PH-187, PH-267, PH-313",Verified
+"Recommendation Table 4, p. 3660",Achieving and maintaining a low-risk profile on optimized medical therapy is recommended as a treatment goal in patients with PAH,"PH-064, PH-188, PH-260, PH-376",Verified
+"Recommendation Table 4, p. 3660","It is recommended to evaluate disease severity in patients with PAH with a panel of data derived from clinical assessment, exercise tests, biochemical markers, echocardiography, and haemodynamic evaluations",PH-303,Verified
+"Recommendation Table 3, p. 3654","Assessing the risk of having PAH based on an evaluation of breathlessness, in combination with echocardiogram or PFTs and BNP/NT-proBNP, should be considered in patients with SSc",PH-394,Verified
+"Recommendation Table 3, p. 3654",Policies to evaluate the risk of having PAH should be considered in hospitals managing patients with SSc,PH-395,Verified
+"Recommendation Table 3, p. 3654","In symptomatic patients with SSc, exercise echocardiography or CPET, or CMR may be considered to aid decisions to perform RHC",PH-396,Verified
+"Recommendation Table 3, p. 3654","In patients with CTD with overlap features of SSc, an annual evaluation of the risk of PAH may be considered",PH-397,Verified
+"Recommendation Table 3, p. 3654","Further tests (echocardiography, BNP/NT-proBNP, PFTs, and/or CPET) should be considered in symptomatic patients with CTD, portal hypertension, or HIV to screen for PAH",PH-398,Verified
+"Recommendation Table 4, p. 3660","optimization of therapy should be considered on an individual basis, while acknowledging that a low-risk profile is not always achievable",PH-399,Verified
+"Recommendation Table 5, p. 3662",Supervised exercise training is recommended in patients with PAH under medical therapy,"PH-067, PH-206, PH-264",Verified
+"Recommendation Table 5, p. 3663",Psychosocial support is recommended in patients with PAH,PH-068,Verified
+"Recommendation Table 5, p. 3663","Immunization of patients with PAH against SARS-CoV-2, influenza, and Streptococcus pneumoniae is recommended","PH-069, PH-233",Verified
+"Recommendation Table 5, p. 3663",Diuretic treatment is recommended in patients with PAH with signs of RV failure and fluid retention,"PH-070, PH-207, PH-289, PH-317",Verified
+"Recommendation Table 5, p. 3663",Long-term oxygen therapy is recommended in patients with PAH whose arterial blood oxygen pressure is <8 kPa (60 mmHg),"PH-071, PH-208",Verified
+"Recommendation Table 5, p. 3663","In the presence of iron-deficiency anaemia, correction of iron status is recommended in patients with PAH","PH-072, PH-189",Verified
+"Recommendation Table 5, p. 3663","In the absence of anaemia, iron repletion may be considered in patients with PAH with iron deficiency","PH-073, PH-190",Verified
+"Recommendation Table 5, p. 3663",Anticoagulation is not generally recommended in patients with PAH but may be considered on an individual basis,"PH-074, PH-191",Verified
+"Recommendation Table 5, p. 3663","The use of ACEis, ARBs, ARNIs, SGLT-2is, beta-blockers, or ivabradine is not recommended in patients with PAH unless required by comorbidities (i.e. high blood pressure, coronary artery disease, left HF, or arrhythmias)","PH-075, PH-192",Verified
+"Recommendation Table 5, p. 3663",In-flight oxygen administration is recommended for patients using oxygen or whose arterial blood oxygen pressure is <8 kPa (60 mmHg) at sea level,"PH-076, PH-195",Verified
+"Recommendation Table 5, p. 3663","For interventions requiring anaesthesia, multidisciplinary consultation at a PH centre to assess risk and benefit should be considered","PH-077, PH-196",Verified
+"Recommendation Table 6, p. 3663","It is recommended that women of childbearing potential with PAH are counselled at the time of diagnosis about the risks and uncertainties associated with becoming pregnant; this should include advice against becoming pregnant, and referral for psychological support where needed","PH-078, PH-193",Verified
+"Recommendation Table 6, p. 3663","It is recommended to provide women of childbearing potential with PAH with clear contraceptive advice, considering the individual needs of the woman but recognizing that the implications of contraceptive failure are significant in PAH","PH-079, PH-292, PH-318",Verified
+"Recommendation Table 6, p. 3663","It is recommended that women with PAH who consider pregnancy or who become pregnant receive prompt counselling in an experienced PH centre, to facilitate genetic counselling and shared decision-making, and to provide psychological support to the patients and their families where needed","PH-080, PH-285",Verified
+"Recommendation Table 6, p. 3663","For women with PAH having a termination of pregnancy, it is recommended that this be performed in PH centres, with psychological support provided to the patients and their families",PH-081,Verified
+"Recommendation Table 6, p. 3663","For women with PAH who desire to have children, where available, adoption and surrogacy with pre-conception genetic counselling may be considered",PH-082,Verified
+"Recommendation Table 6, p. 3663","As teratogenic potential has been reported in pre-clinical models for endothelin receptor antagonists and riociguat, these drugs are not recommended during pregnancy","PH-083, PH-194, PH-310",Verified
+"Recommendation Table 7, p. 3664","High doses of CCBs are recommended in patients with IPAH, HPAH, or DPAH who are responders to acute vasoreactivity testing",PH-084,Verified
+"Recommendation Table 7, p. 3664","Close follow-up with complete reassessment after 3–4 months of therapy (including RHC) is recommended in patients with IPAH, HPAH, or DPAH treated with high doses of CCBs","PH-085, PH-325",Verified
+"Recommendation Table 7, p. 3664","Continuing high doses of CCBs is recommended in patients with IPAH, HPAH, or DPAH in WHO-FC I or II with marked haemodynamic improvement (mPAP <30 mmHg and PVR <4 WU)","PH-086, PH-226",Verified
+"Recommendation Table 7, p. 3664",Initiating PAH therapy is recommended in patients who remain in WHO-FC III or IV or those without marked haemodynamic improvement after high doses of CCBs,"PH-087, PH-227",Verified
+"Recommendation Table 7, p. 3664","In patients with a positive vasoreactivity test but insufficient long-term response to CCBs who require additional PAH therapy, continuation of CCB therapy should be considered",PH-088,Verified
+"Recommendation Table 7, p. 3664",CCBs are not recommended in patients without a vasoreactivity study or non-responders,PH-089,Verified
+"Recommendation Table 8, p. 3668","In patients with IPAH/HPAH/DPAH who present at high risk of death, initial combination therapy with a PDE5i, an ERA, and i.v./s.c. prostacyclin analogues should be considered","PH-090, PH-239",Verified
+"Recommendation Table 8, p. 3668","In patients with IPAH/HPAH/DPAH who present at intermediate–low risk of death while receiving ERA/PDE5i therapy, the addition of selexipag should be considered","PH-091, PH-140",Verified
+"Recommendation Table 8, p. 3668","In patients with IPAH/HPAH/DPAH who present at intermediate–high or high risk of death while receiving ERA/PDE5i therapy, the addition of i.v./s.c. prostacyclin analogues and referral for LTx evaluation should be considered","PH-092, PH-141",Verified
+"Recommendation Table 8, p. 3668","In patients with IPAH/HPAH/DPAH who present at intermediate–low risk of death while receiving ERA/PDE5i therapy, switching from PDE5i to riociguat may be considered","PH-093, PH-142",Verified
+"Recommendation Table 8, p. 3669","In patients with IPAH/HPAH/DPAH who present at low or intermediate risk of death, initial combination therapy with a PDE5i and an ERA is recommended",PH-094,Verified
+"Recommendation Table 8, p. 3669","Initial triple-combination therapy including i.v./s.c. prostacyclin analogues may also be considered in patients presenting at intermediate risk but severe haemodynamic impairment (e.g. RAP ≥20 mmHg, CI <2.0 L/min/m², SVI <31 mL/m², and/or PVR ≥12 WU)",PH-240,Verified
+"Recommendation Table 9, p. 3669",Initial combination therapy with ambrisentan and tadalafil is recommended,PH-095,Verified
+"Recommendation Table 9, p. 3669",Initial combination therapy with macitentan and tadalafil is recommended,PH-096,Verified
+"Recommendation Table 9, p. 3669",Initial combination therapy with other ERAs and PDE5is should be considered,PH-097,Verified
+"Recommendation Table 9, p. 3669","Initial combination therapy with macitentan, tadalafil, and selexipag is not recommended",PH-098,Verified
+"Recommendation Table 10, p. 3670",The addition of macitentan to PDE5is or oral/inhaled prostacyclin analogues is recommended to reduce the risk of morbidity/mortality events,"PH-099, PH-241",Verified
+"Recommendation Table 10, p. 3670",The addition of selexipag to ERAs and/or PDE5is is recommended to reduce the risk of morbidity/mortality events,PH-100,Verified
+"Recommendation Table 10, p. 3670",The addition of oral treprostinil to ERA or PDE5i/riociguat monotherapy is recommended to reduce the risk of morbidity/mortality events,"PH-101, PH-242",Verified
+"Recommendation Table 10, p. 3670",The addition of bosentan to sildenafil is not recommended to reduce the risk of morbidity/mortality events,PH-102,Verified
+"Recommendation Table 10, p. 3670",The addition of sildenafil to epoprostenol is recommended to improve exercise capacity,PH-103,Verified
+"Recommendation Table 10, p. 3670",The addition of inhaled treprostinil to sildenafil or bosentan monotherapy should be considered to improve exercise capacity,PH-104,Verified
+"Recommendation Table 10, p. 3670",The addition of riociguat to bosentan should be considered to improve exercise capacity,PH-105,Verified
+"Recommendation Table 10, p. 3670",The addition of tadalafil to bosentan may be considered to improve exercise capacity,PH-106,Verified
+"Recommendation Table 10, p. 3670",The addition of inhaled iloprost to bosentan may be considered to improve exercise capacity,PH-107,Verified
+"Recommendation Table 10, p. 3670",The addition of ambrisentan to sildenafil may be considered to improve exercise capacity,PH-108,Verified
+"Recommendation Table 10, p. 3670",The addition of bosentan to sildenafil may be considered to improve exercise capacity,PH-109,Verified
+"Recommendation Table 10, p. 3670",The addition of sildenafil to bosentan may be considered to improve exercise capacity,PH-110,Verified
+"Recommendation Table 10, p. 3670",Combining riociguat and PDE5is is not recommended,PH-111,Verified
+"Recommendation Table 10, p. 3670",combining riociguat with any PDE5i is contraindicated.,"PH-243, PH-271",Verified
+"Recommendation Table 10, p. 3670",It is recommended to base treatment escalations on risk assessment and general treatment strategies (see Figure 9),"PH-126, PH-287, PH-305",Verified
+"Recommendation Table 10, p. 3670",Other sequential double- or triple-combination therapies may be considered to improve exercise capacity and/or alleviate PH symptoms,PH-127,Verified
+"Recommendation Table 10, p. 3670",ERAs used in the GRIPHON study were bosentan and ambrisentan.,PH-385,Verified
+"Recommendation Table 11, p. 3671","In patients with IPAH/HPAH/DPAH and cardiopulmonary comorbidities, initial monotherapy with a PDE5i or an ERA should be considered","PH-112, PH-143, PH-297",Verified
+"Recommendation Table 11, p. 3671","In patients with IPAH/HPAH/DPAH with cardiopulmonary comorbidities who present at intermediate or high risk of death while receiving PDE5i or ERA monotherapy, additional PAH medication may be considered on an individual basis","PH-113, PH-144",Verified
+"Recommendation Table 12, p. 3672","When managing patients with right HF in the ICU, it is recommended to involve physicians with expertise, treat causative factors, and use supportive measures including inotropes and vasopressors, fluid management, and PAH drugs as appropriate","PH-145, PH-269",Verified
+"Recommendation Table 12, p. 3672","Mechanical circulatory support may be an option for selected patients as a bridge to transplantation or recovery, and interhospital transfer should be considered if such resources are unavailable on site",PH-146,Verified
+"Recommendation Table 13, p. 3673","It is recommended that potentially eligible candidates are referred for LTx evaluation when they have an inadequate response to oral combination therapy, indicated by an intermediate–high or high risk or by a REVEAL risk score >7","PH-147, PH-274",Verified
+"Recommendation Table 13, p. 3673","It is recommended to list patients for LTx who present with a high risk of death or with a REVEAL risk score ≥10 despite receiving optimized medical therapy, including s.c. or i.v. prostacyclin analogues",PH-148,Verified
+"Recommendation Table 14, p. 3674","In patients with suspected drug- or toxin-associated PAH, it is recommended to immediately discontinue the causative agent whenever possible",PH-149,Verified
+"Recommendation Table 14, p. 3675","Patients with low-risk PAH should be re-evaluated 3–4 months after discontinuing the suspected drug or toxin, and PAH therapy may be considered when the haemodynamics have not normalized",PH-150,Verified
+"Recommendation Table 16, p. 3676","In patients with PAH associated with HIV infection, antiretroviral treatment according to current guidelines is recommended",PH-151,Verified
+"Recommendation Table 16, p. 3676","In patients with PAH associated with HIV infection, initial monotherapy should be considered, followed by sequential combination if necessary, taking into consideration comorbidities and drug–drug interactions",PH-152,Verified
+"Recommendation Table 17, p. 3677","Echocardiography is recommended in patients with liver disease or portal hypertension with signs or symptoms suggestive of PH, and as a screening tool in patients evaluated for liver transplantation or transjugular portosystemic shunt",PH-153,Verified
+"Recommendation Table 17, p. 3677","In patients with PAH associated with portal hypertension, initial monotherapy should be considered, followed by sequential combination if necessary, taking into consideration the underlying liver disease and indication for liver transplantation",PH-154,Verified
+"Recommendation Table 17, p. 3677","Drugs approved for PAH are not recommended for patients with portal hypertension and unclassified PH (i.e. elevated mPAP, high CO, and a normal PVR)","PH-155, PH-307",Verified
+"Recommendation Table 18, p. 3680","In patients with an ASD, VSD, or PDA and a PVR <3 WU, shunt closure is recommended",PH-156,Verified
+"Recommendation Table 18, p. 3680","In patients with an ASD, VSD, or PDA and a PVR of 3–5 WU, shunt closure should be considered","PH-157, PH-378",Verified
+"Recommendation Table 18, p. 3680","In patients with an ASD and a PVR >5 WU that declines to <5 WU with PAH treatment, shunt closure may be considered",PH-158,Verified
+"Recommendation Table 15, p. 3675","In patients with PAH associated with CTD, treatment of the underlying condition according to current guidelines is recommended",PH-245,Verified
+"Recommendation Table 20, p. 3681",Lung biopsy is not recommended to confirm a diagnosis of PVOD/PCH,PH-246,Verified
+"Recommendation Table 17, p. 3677","Liver transplantation should be considered on an individual basis in patients with PAH associated with portal hypertension, as long as PVR is normal or near normal with PAH therapy",PH-247,Verified
+"Recommendation Table 19, p. 3680","In the absence of significant haemoptysis, oral anticoagulant treatment may be considered in patients with Eisenmenger syndrome with pulmonary artery thrombosis","PH-261, PH-338",Verified
+"Recommendation Table 15, p. 3676","In patients with PAH associated with CTD, the same treatment algorithm as for patients with IPAH is recommended",PH-272,Verified
+"Recommendation Table 14, p. 3674",It is recommended to make a diagnosis of drug- or toxin-associated PAH in patients who had relevant exposure and in whom other causes of PH have been excluded,PH-306,Verified
+"Recommendation Table 18, p. 3680","In patients with a VSD or PDA and a PVR >5 WU, shunt closure may be considered after careful evaluation in specialized centres",PH-328,Verified
+"Recommendation Table 18, p. 3680","In patients with an ASD and a PVR >5 WU despite PAH treatment, shunt closure is not recommended",PH-329,Verified
+"Recommendation Table 19, p. 3680",Risk assessment is recommended for patients with persistent PAH after defect closure,PH-330,Verified
+"Recommendation Table 19, p. 3680",Risk assessment should be considered in patients with Eisenmenger syndrome,PH-331,Verified
+"Recommendation Table 19, p. 3680",Bosentan is recommended in symptomatic patients with Eisenmenger syndrome to improve exercise capacity,PH-332,Verified
+"Recommendation Table 19, p. 3680","In patients with Eisenmenger syndrome, the use of supplemental oxygen therapy should be considered in cases where it consistently increases arterial oxygen saturation and reduces symptoms",PH-333,Verified
+"Recommendation Table 19, p. 3680",Supplemental iron treatment should be considered in patients with iron deficiency,PH-334,Verified
+"Recommendation Table 19, p. 3680","In patients with adult CHD, including Eisenmenger syndrome, other ERAs, PDE5is, riociguat, prostacyclin analogues, and prostacyclin receptor agonists should be considered",PH-335,Verified
+"Recommendation Table 19, p. 3680","In patients with PAH after corrected adult CHD, initial oral combination therapy with drugs approved for PAH should be considered for patients at low and intermediate risk, while initial combination therapy including i.v./s.c. prostacyclin analogues should be considered for patients at high risk",PH-336,Verified
+"Recommendation Table 19, p. 3680","In patients with adult CHD, including Eisenmenger syndrome, sequential combination therapy should be considered if patients do not meet treatment goals",PH-337,Verified
+"Recommendation Table 19, p. 3680","In women with Eisenmenger syndrome, pregnancy is not recommended",PH-339,Verified
+"Recommendation Table 19, p. 3680","In patients with Eisenmenger syndrome, routine phlebotomy to lower elevated haematocrit is not recommended",PH-340,Verified
+"Recommendation Table 20, p. 3681",Identification of biallelic EIF2AK4 mutations is recommended to confirm a diagnosis of heritable PVOD/PCH,PH-341,Verified
+"Recommendation Table 20, p. 3681",Referral of eligible patients with PVOD/PCH to a transplant centre for evaluation is recommended as soon as the diagnosis is established,PH-342,Verified
+"Recommendation Table 20, p. 3681","A combination of clinical and radiological findings, ABG, PFTs, and genetic testing is recommended to diagnose PAH with signs of venous and/or capillary involvement (PVOD/PCH)",PH-379,Verified
+"Recommendation Table 20, p. 3681","In patients with PVOD/PCH, the use of drugs approved for PAH may be considered with careful monitoring of clinical symptoms and gas exchange",PH-380,Verified
+"Recommendation Table 14, p. 3675",Consider immediate PAH therapy at intermediate or high risk at diagnosis,,Dedicated question pending
+"Recommendation Table 17, p. 3677",Refer established portopulmonary PAH to centres experienced with both conditions,,Dedicated question pending
